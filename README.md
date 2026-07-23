@@ -107,6 +107,8 @@ Aspiring Software Engineer passionate about building innovative applications, wr
 
 - 💼 LinkedIn: www.linkedin.com/in/harithrarama
 - 📧 Email: harithra0604@gmail.com
+- 🌐 Portfolio: https://portfolio-plum-xi-79.vercel.app/
+- 
 
 ---
 
