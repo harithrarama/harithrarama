@@ -67,10 +67,16 @@
 
 ## 🚀 Featured Projects
 
-### Internship Management System
+**Internship Management System**
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB
 
 A full-stack web application for managing internship records, students, coordinators, and administrators with secure authentication and responsive design.
+
+**Netflix Clone**
+
+**Tech Stack:** React.js, JavaScript, HTML5, CSS3, TMDB REST API
+
+A responsive Netflix-inspired streaming application with dynamic movie data, categories, posters, and trailers powered by the TMDB REST API.
 
 ---
 
@@ -83,6 +89,7 @@ A full-stack web application for managing internship records, students, coordina
 - Oracle Cloud Infrastructure Foundations Associate
 - Deloitte Technology Job Simulation
 - Tata Job Simulation
+- Python Freecodecamp Certification
 
 ---
 
