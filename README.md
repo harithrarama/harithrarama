@@ -123,10 +123,10 @@
 
 ## 📈 Contribution Activity
 
+## 📈 Contribution Activity
+
 <div align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=harithrarama&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" width="100%"/>
-
 </div>
 
 ---
