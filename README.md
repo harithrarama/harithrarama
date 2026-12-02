@@ -108,10 +108,15 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harithrarama&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harithrarama&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harithrarama&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harithrarama&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0"/>
+
 <br/><br/>
+
 <img width="70%" src="https://streak-stats.demolab.com?user=harithrarama&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0"/>
+
 </div>
 
 ---
